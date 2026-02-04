@@ -1,0 +1,316 @@
+31/1/2026 -- 15:15:32 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+31/1/2026 -- 15:15:32 - <Info> - CPUs/cores online: 2
+31/1/2026 -- 15:15:32 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:32 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:32 - <Info> - fast output device (regular) initialized: fast.log
+31/1/2026 -- 15:15:32 - <Info> - eve-log output device (regular) initialized: eve.json
+31/1/2026 -- 15:15:32 - <Info> - stats output device (regular) initialized: stats.log
+31/1/2026 -- 15:15:32 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+31/1/2026 -- 15:15:32 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+31/1/2026 -- 15:15:32 - <Info> - Threshold config parsed: 0 rule(s) found
+31/1/2026 -- 15:15:32 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+31/1/2026 -- 15:15:33 - <Info> - Going to use 2 thread(s)
+31/1/2026 -- 15:15:33 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+31/1/2026 -- 15:15:33 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+31/1/2026 -- 15:15:33 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+31/1/2026 -- 15:15:33 - <Info> - CPUs/cores online: 2
+31/1/2026 -- 15:15:33 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:33 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:33 - <Info> - fast output device (regular) initialized: fast.log
+31/1/2026 -- 15:15:33 - <Info> - eve-log output device (regular) initialized: eve.json
+31/1/2026 -- 15:15:33 - <Info> - stats output device (regular) initialized: stats.log
+31/1/2026 -- 15:15:33 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+31/1/2026 -- 15:15:33 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+31/1/2026 -- 15:15:33 - <Info> - Threshold config parsed: 0 rule(s) found
+31/1/2026 -- 15:15:33 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+31/1/2026 -- 15:15:33 - <Info> - Going to use 2 thread(s)
+31/1/2026 -- 15:15:33 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+31/1/2026 -- 15:15:33 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+31/1/2026 -- 15:15:33 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+31/1/2026 -- 15:15:33 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+31/1/2026 -- 15:15:33 - <Info> - CPUs/cores online: 2
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:34 - <Info> - fast output device (regular) initialized: fast.log
+31/1/2026 -- 15:15:34 - <Info> - eve-log output device (regular) initialized: eve.json
+31/1/2026 -- 15:15:34 - <Info> - stats output device (regular) initialized: stats.log
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+31/1/2026 -- 15:15:34 - <Info> - Threshold config parsed: 0 rule(s) found
+31/1/2026 -- 15:15:34 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+31/1/2026 -- 15:15:34 - <Info> - Going to use 2 thread(s)
+31/1/2026 -- 15:15:34 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+31/1/2026 -- 15:15:34 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+31/1/2026 -- 15:15:34 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+31/1/2026 -- 15:15:34 - <Info> - CPUs/cores online: 2
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:34 - <Info> - fast output device (regular) initialized: fast.log
+31/1/2026 -- 15:15:34 - <Info> - eve-log output device (regular) initialized: eve.json
+31/1/2026 -- 15:15:34 - <Info> - stats output device (regular) initialized: stats.log
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+31/1/2026 -- 15:15:34 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+31/1/2026 -- 15:15:34 - <Info> - Threshold config parsed: 0 rule(s) found
+31/1/2026 -- 15:15:34 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+31/1/2026 -- 15:15:34 - <Info> - Going to use 2 thread(s)
+31/1/2026 -- 15:15:34 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+31/1/2026 -- 15:15:34 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+31/1/2026 -- 15:15:34 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+31/1/2026 -- 15:15:34 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+31/1/2026 -- 15:15:34 - <Info> - CPUs/cores online: 2
+31/1/2026 -- 15:15:35 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:35 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+31/1/2026 -- 15:15:35 - <Info> - fast output device (regular) initialized: fast.log
+31/1/2026 -- 15:15:35 - <Info> - eve-log output device (regular) initialized: eve.json
+31/1/2026 -- 15:15:35 - <Info> - stats output device (regular) initialized: stats.log
+31/1/2026 -- 15:15:35 - <Warning> - [ERRCODE: SC_ERR_NO_RULES(42)] - No rule files match the pattern /etc/suricata/rules/suricata.rules
+31/1/2026 -- 15:15:35 - <Warning> - [ERRCODE: SC_ERR_NO_RULES_LOADED(43)] - 1 rule files specified, but no rules were loaded!
+31/1/2026 -- 15:15:35 - <Info> - Threshold config parsed: 0 rule(s) found
+31/1/2026 -- 15:15:35 - <Info> - 0 signatures processed. 0 are IP-only rules, 0 are inspecting packet payload, 0 inspect application layer, 0 are decoder event only
+31/1/2026 -- 15:15:35 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+31/1/2026 -- 15:15:35 - <Info> - Going to use 2 thread(s)
+31/1/2026 -- 15:15:35 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+31/1/2026 -- 15:15:35 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+31/1/2026 -- 15:15:35 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+31/1/2026 -- 15:15:35 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+31/1/2026 -- 15:15:35 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:28:38 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:28:38 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:28:38 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:28:38 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:28:38 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:28:38 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:28:38 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:29:00 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:29:00 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:29:02 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:29:24 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:29:24 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:29:24 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:29:24 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:29:24 - <Notice> - Signal Received.  Stopping engine.
+3/2/2026 -- 16:29:24 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:29:24 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:29:24 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:29:24 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:29:25 - <Info> - time elapsed 0.753s
+3/2/2026 -- 16:29:25 - <Info> - Alerts: 0
+3/2/2026 -- 16:29:26 - <Info> - cleaning up signature grouping structure... complete
+3/2/2026 -- 16:29:26 - <Notice> - Stats for 'eth0':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
+3/2/2026 -- 16:29:26 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:29:26 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:29:26 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:29:26 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:29:26 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:29:26 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:29:26 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:29:47 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:29:47 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:29:49 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:30:11 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:30:11 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:30:12 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:30:12 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:30:12 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:30:12 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:30:12 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:30:12 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:30:12 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:30:12 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:30:12 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:30:12 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:30:12 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:30:12 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:30:33 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:30:33 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:30:35 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:30:58 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:30:58 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:30:58 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:30:58 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:30:58 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:30:58 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:30:58 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:30:59 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:30:59 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:30:59 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:30:59 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:30:59 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:30:59 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:30:59 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:31:22 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:31:22 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:31:24 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:31:47 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:31:47 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:31:47 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:31:47 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:31:47 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:31:47 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:31:47 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:31:48 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:31:48 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:31:48 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:31:48 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:31:48 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:31:48 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:31:48 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:32:10 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:32:11 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:32:13 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:32:36 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:32:36 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:32:36 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:32:36 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:32:36 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:32:36 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:32:36 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:32:36 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:32:36 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:32:36 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:32:36 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:32:37 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:32:37 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:32:37 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:32:59 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:32:59 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:33:01 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:33:26 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:33:26 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:33:26 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:33:26 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:33:26 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:33:26 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:33:26 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:33:26 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:33:26 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:33:26 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:33:26 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:33:26 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:33:26 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:33:26 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:33:49 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:33:49 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:33:51 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:34:14 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:34:14 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:34:15 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:34:15 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:34:15 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:34:15 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:34:15 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:34:15 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:34:15 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:34:15 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:34:15 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:34:15 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:34:15 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:34:15 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:34:37 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:34:37 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:34:39 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:35:04 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:35:04 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:35:04 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:35:04 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:35:04 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:35:04 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:35:04 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:35:05 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:35:05 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:35:05 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:35:05 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:35:05 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:35:05 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:35:05 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:35:28 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:35:29 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:35:31 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:35:55 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:35:55 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:35:55 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:35:55 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:35:55 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:35:55 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:35:55 - <Error> - [ERRCODE: SC_ERR_FATAL(171)] - thread W#01-eth0 failed
+3/2/2026 -- 16:35:55 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:35:55 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:35:55 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:35:55 - <Warning> - [ERRCODE: SC_ERR_SYSCALL(50)] - Failure when trying to get MTU via ioctl for 'eth0': No such device (19)
+3/2/2026 -- 16:35:55 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:35:55 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:35:55 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:36:17 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:36:17 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:36:19 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:36:43 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find type for iface "eth0": No such device
+3/2/2026 -- 16:36:43 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:36:43 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:36:43 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:36:43 - <Notice> - Signal Received.  Stopping engine.
+3/2/2026 -- 16:36:43 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:36:43 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Unable to find iface eth0: No such device
+3/2/2026 -- 16:36:43 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:36:43 - <Error> - [ERRCODE: SC_ERR_AFP_CREATE(190)] - Couldn't init AF_PACKET socket, fatal error
+3/2/2026 -- 16:36:44 - <Info> - time elapsed 0.751s
+3/2/2026 -- 16:36:44 - <Info> - Alerts: 0
+3/2/2026 -- 16:36:44 - <Info> - cleaning up signature grouping structure... complete
+3/2/2026 -- 16:36:44 - <Notice> - Stats for 'eth0':  pkts: 0, drop: 0 (-nan%), invalid chksum: 0
+3/2/2026 -- 16:36:45 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:36:45 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:36:45 - <Info> - Found an MTU of 1500 for 'enp0s8'
+3/2/2026 -- 16:36:45 - <Info> - Found an MTU of 1500 for 'enp0s8'
+3/2/2026 -- 16:36:45 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:36:45 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:36:45 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:37:07 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:37:07 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:37:09 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:37:33 - <Info> - Going to use 2 thread(s)
+3/2/2026 -- 16:37:33 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+3/2/2026 -- 16:37:33 - <Notice> - all 2 packet processing threads, 4 management threads initialized, engine started.
+3/2/2026 -- 16:37:33 - <Info> - All AFP capture threads are running.
+3/2/2026 -- 16:43:03 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+3/2/2026 -- 16:43:03 - <Info> - CPUs/cores online: 2
+3/2/2026 -- 16:43:03 - <Info> - fast output device (regular) initialized: fast.log
+3/2/2026 -- 16:43:03 - <Info> - eve-log output device (regular) initialized: eve.json
+3/2/2026 -- 16:43:03 - <Info> - stats output device (regular) initialized: stats.log
+3/2/2026 -- 16:43:25 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+3/2/2026 -- 16:43:25 - <Info> - Threshold config parsed: 0 rule(s) found
+3/2/2026 -- 16:43:27 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+3/2/2026 -- 16:43:49 - <Notice> - Configuration provided was successfully loaded. Exiting.
+3/2/2026 -- 16:43:50 - <Info> - cleaning up signature grouping structure... complete
+3/2/2026 -- 16:49:51 - <Info> - Unix socket: lost connection with client
+4/2/2026 -- 00:11:37 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+4/2/2026 -- 00:11:37 - <Info> - CPUs/cores online: 1
+4/2/2026 -- 00:11:38 - <Info> - Found an MTU of 1500 for 'enp0s8'
+4/2/2026 -- 00:11:38 - <Info> - Found an MTU of 1500 for 'enp0s8'
+4/2/2026 -- 00:11:38 - <Info> - fast output device (regular) initialized: fast.log
+4/2/2026 -- 00:11:38 - <Info> - eve-log output device (regular) initialized: eve.json
+4/2/2026 -- 00:11:38 - <Info> - stats output device (regular) initialized: stats.log
+4/2/2026 -- 00:12:24 - <Info> - 1 rule files processed. 48060 rules successfully loaded, 0 rules failed
+4/2/2026 -- 00:12:24 - <Info> - Threshold config parsed: 0 rule(s) found
+4/2/2026 -- 00:12:27 - <Info> - 48063 signatures processed. 1265 are IP-only rules, 5191 are inspecting packet payload, 41391 inspect application layer, 108 are decoder event only
+4/2/2026 -- 00:12:52 - <Info> - Going to use 1 thread(s)
+4/2/2026 -- 00:12:52 - <Info> - Using unix socket file '/var/run/suricata-command.socket'
+4/2/2026 -- 00:12:52 - <Notice> - all 1 packet processing threads, 4 management threads initialized, engine started.
+4/2/2026 -- 00:12:52 - <Info> - All AFP capture threads are running.
+4/2/2026 -- 01:10:14 - <Notice> - This is Suricata version 6.0.10 RELEASE running in SYSTEM mode
+4/2/2026 -- 01:10:14 - <Info> - CPUs/cores online: 1
+4/2/2026 -- 01:10:14 - <Info> - Found an MTU of 1500 for 'enp0s8'
+4/2/2026 -- 01:10:14 - <Info> - Found an MTU of 1500 for 'enp0s8'
+4/2/2026 -- 01:10:14 - <Error> - [ERRCODE: SC_ERR_INITIALIZATION(45)] - pid file '/var/run/suricata.pid' exists and Suricata appears to be running. Aborting!

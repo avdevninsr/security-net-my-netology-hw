@@ -1,0 +1,311 @@
+2026-02-04 00:44:00,998 fail2ban.server         [13636]: INFO    --------------------------------------------------
+2026-02-04 00:44:00,998 fail2ban.server         [13636]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 00:44:00,999 fail2ban.observer       [13636]: INFO    Observer start...
+2026-02-04 00:44:01,010 fail2ban.database       [13636]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 00:44:01,016 fail2ban.database       [13636]: WARNING New database created. Version '4'
+2026-02-04 00:44:01,017 fail2ban.jail           [13636]: INFO    Creating new jail 'sshd'
+2026-02-04 00:44:01,580 fail2ban.jail           [13636]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 00:44:01,582 fail2ban.jail           [13636]: INFO    Initiated 'systemd' backend
+2026-02-04 00:44:01,583 fail2ban.filter         [13636]: INFO      maxLines: 1
+2026-02-04 00:44:01,603 fail2ban.filtersystemd  [13636]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:44:01,603 fail2ban.filter         [13636]: INFO      maxRetry: 4
+2026-02-04 00:44:01,603 fail2ban.filter         [13636]: INFO      findtime: 30
+2026-02-04 00:44:01,603 fail2ban.actions        [13636]: INFO      banTime: 60
+2026-02-04 00:44:01,604 fail2ban.filter         [13636]: INFO      encoding: UTF-8
+2026-02-04 00:44:01,604 fail2ban.jail           [13636]: INFO    Creating new jail 'ssh'
+2026-02-04 00:44:01,604 fail2ban.jail           [13636]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 00:44:01,605 fail2ban.jail           [13636]: INFO    Initiated 'systemd' backend
+2026-02-04 00:44:01,606 fail2ban.filter         [13636]: INFO      maxLines: 1
+2026-02-04 00:44:01,607 fail2ban.filtersystemd  [13636]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:44:01,608 fail2ban.filter         [13636]: INFO      maxRetry: 4
+2026-02-04 00:44:01,608 fail2ban.filter         [13636]: INFO      findtime: 30
+2026-02-04 00:44:01,608 fail2ban.actions        [13636]: INFO      banTime: 60
+2026-02-04 00:44:01,608 fail2ban.filter         [13636]: INFO      encoding: UTF-8
+2026-02-04 00:44:01,610 fail2ban.jail           [13636]: INFO    Jail 'sshd' started
+2026-02-04 00:44:01,613 fail2ban.jail           [13636]: INFO    Jail 'ssh' started
+2026-02-04 00:44:01,718 fail2ban.filtersystemd  [13636]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 00:44:01,719 fail2ban.filtersystemd  [13636]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 00:46:15,097 fail2ban.server         [13636]: INFO    Shutdown in progress...
+2026-02-04 00:46:15,097 fail2ban.observer       [13636]: INFO    Observer stop ... try to end queue 5 seconds
+2026-02-04 00:46:15,118 fail2ban.observer       [13636]: INFO    Observer stopped, 0 events remaining.
+2026-02-04 00:46:15,159 fail2ban.server         [13636]: INFO    Stopping all jails
+2026-02-04 00:46:15,704 fail2ban.actions        [13636]: NOTICE  [sshd] Flush ticket(s) with iptables
+2026-02-04 00:46:15,704 fail2ban.jail           [13636]: INFO    Jail 'sshd' stopped
+2026-02-04 00:46:15,704 fail2ban.actions        [13636]: NOTICE  [ssh] Flush ticket(s) with iptablesd
+2026-02-04 00:46:15,705 fail2ban.jail           [13636]: INFO    Jail 'ssh' stopped
+2026-02-04 00:46:15,705 fail2ban.database       [13636]: INFO    Connection to database closed.
+2026-02-04 00:46:15,705 fail2ban.server         [13636]: INFO    Exiting Fail2ban
+2026-02-04 00:46:15,937 fail2ban.server         [14536]: INFO    --------------------------------------------------
+2026-02-04 00:46:15,937 fail2ban.server         [14536]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 00:46:15,938 fail2ban.observer       [14536]: INFO    Observer start...
+2026-02-04 00:46:15,944 fail2ban.database       [14536]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 00:46:15,945 fail2ban.jail           [14536]: INFO    Creating new jail 'sshd'
+2026-02-04 00:46:16,488 fail2ban.jail           [14536]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 00:46:16,489 fail2ban.jail           [14536]: INFO    Initiated 'systemd' backend
+2026-02-04 00:46:16,490 fail2ban.filter         [14536]: INFO      maxLines: 1
+2026-02-04 00:46:16,545 fail2ban.filtersystemd  [14536]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:46:16,546 fail2ban.filter         [14536]: INFO      maxRetry: 4
+2026-02-04 00:46:16,546 fail2ban.filter         [14536]: INFO      findtime: 30
+2026-02-04 00:46:16,546 fail2ban.actions        [14536]: INFO      banTime: 60
+2026-02-04 00:46:16,546 fail2ban.filter         [14536]: INFO      encoding: UTF-8
+2026-02-04 00:46:16,547 fail2ban.jail           [14536]: INFO    Creating new jail 'ssh'
+2026-02-04 00:46:16,547 fail2ban.jail           [14536]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 00:46:16,551 fail2ban.jail           [14536]: INFO    Initiated 'systemd' backend
+2026-02-04 00:46:16,551 fail2ban.filter         [14536]: INFO      maxLines: 1
+2026-02-04 00:46:16,552 fail2ban.filtersystemd  [14536]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:46:16,552 fail2ban.filter         [14536]: INFO      maxRetry: 4
+2026-02-04 00:46:16,553 fail2ban.filter         [14536]: INFO      findtime: 30
+2026-02-04 00:46:16,553 fail2ban.actions        [14536]: INFO      banTime: 60
+2026-02-04 00:46:16,553 fail2ban.filter         [14536]: INFO      encoding: UTF-8
+2026-02-04 00:46:16,560 fail2ban.filtersystemd  [14536]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 00:46:16,561 fail2ban.jail           [14536]: INFO    Jail 'sshd' started
+2026-02-04 00:46:16,562 fail2ban.filtersystemd  [14536]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 00:46:16,564 fail2ban.jail           [14536]: INFO    Jail 'ssh' started
+2026-02-04 00:48:00,870 fail2ban.server         [14536]: INFO    Shutdown in progress...
+2026-02-04 00:48:00,870 fail2ban.observer       [14536]: INFO    Observer stop ... try to end queue 5 seconds
+2026-02-04 00:48:00,891 fail2ban.observer       [14536]: INFO    Observer stopped, 0 events remaining.
+2026-02-04 00:48:00,932 fail2ban.server         [14536]: INFO    Stopping all jails
+2026-02-04 00:48:01,222 fail2ban.actions        [14536]: NOTICE  [ssh] Flush ticket(s) with iptablesd
+2026-02-04 00:48:01,222 fail2ban.actions        [14536]: NOTICE  [sshd] Flush ticket(s) with iptables
+2026-02-04 00:48:01,223 fail2ban.jail           [14536]: INFO    Jail 'sshd' stopped
+2026-02-04 00:48:01,223 fail2ban.jail           [14536]: INFO    Jail 'ssh' stopped
+2026-02-04 00:48:01,223 fail2ban.database       [14536]: INFO    Connection to database closed.
+2026-02-04 00:48:01,224 fail2ban.server         [14536]: INFO    Exiting Fail2ban
+2026-02-04 00:48:01,450 fail2ban.server         [15255]: INFO    --------------------------------------------------
+2026-02-04 00:48:01,450 fail2ban.server         [15255]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 00:48:01,451 fail2ban.observer       [15255]: INFO    Observer start...
+2026-02-04 00:48:01,457 fail2ban.database       [15255]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 00:48:01,458 fail2ban.jail           [15255]: INFO    Creating new jail 'sshd'
+2026-02-04 00:48:01,757 fail2ban.jail           [15255]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 00:48:01,758 fail2ban.jail           [15255]: INFO    Initiated 'systemd' backend
+2026-02-04 00:48:01,759 fail2ban.filter         [15255]: INFO      maxLines: 1
+2026-02-04 00:48:01,777 fail2ban.filtersystemd  [15255]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:48:01,778 fail2ban.filter         [15255]: INFO      maxRetry: 4
+2026-02-04 00:48:01,778 fail2ban.filter         [15255]: INFO      findtime: 30
+2026-02-04 00:48:01,778 fail2ban.actions        [15255]: INFO      banTime: 60
+2026-02-04 00:48:01,778 fail2ban.filter         [15255]: INFO      encoding: UTF-8
+2026-02-04 00:48:01,778 fail2ban.jail           [15255]: INFO    Creating new jail 'ssh'
+2026-02-04 00:48:01,779 fail2ban.jail           [15255]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 00:48:01,779 fail2ban.jail           [15255]: INFO    Initiated 'systemd' backend
+2026-02-04 00:48:01,780 fail2ban.filter         [15255]: INFO      maxLines: 1
+2026-02-04 00:48:01,781 fail2ban.filtersystemd  [15255]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:48:01,781 fail2ban.filter         [15255]: INFO      maxRetry: 4
+2026-02-04 00:48:01,781 fail2ban.filter         [15255]: INFO      findtime: 30
+2026-02-04 00:48:01,781 fail2ban.actions        [15255]: INFO      banTime: 60
+2026-02-04 00:48:01,781 fail2ban.filter         [15255]: INFO      encoding: UTF-8
+2026-02-04 00:48:01,784 fail2ban.filtersystemd  [15255]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 00:48:01,785 fail2ban.jail           [15255]: INFO    Jail 'sshd' started
+2026-02-04 00:48:01,786 fail2ban.filtersystemd  [15255]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 00:48:01,787 fail2ban.jail           [15255]: INFO    Jail 'ssh' started
+2026-02-04 00:49:15,282 fail2ban.server         [15255]: INFO    Shutdown in progress...
+2026-02-04 00:49:15,282 fail2ban.observer       [15255]: INFO    Observer stop ... try to end queue 5 seconds
+2026-02-04 00:49:15,303 fail2ban.observer       [15255]: INFO    Observer stopped, 0 events remaining.
+2026-02-04 00:49:15,344 fail2ban.server         [15255]: INFO    Stopping all jails
+2026-02-04 00:49:15,828 fail2ban.actions        [15255]: NOTICE  [ssh] Flush ticket(s) with iptablesd
+2026-02-04 00:49:15,828 fail2ban.actions        [15255]: NOTICE  [sshd] Flush ticket(s) with iptables
+2026-02-04 00:49:15,829 fail2ban.jail           [15255]: INFO    Jail 'sshd' stopped
+2026-02-04 00:49:15,829 fail2ban.jail           [15255]: INFO    Jail 'ssh' stopped
+2026-02-04 00:49:15,829 fail2ban.database       [15255]: INFO    Connection to database closed.
+2026-02-04 00:49:15,829 fail2ban.server         [15255]: INFO    Exiting Fail2ban
+2026-02-04 00:49:53,571 fail2ban.server         [16027]: INFO    --------------------------------------------------
+2026-02-04 00:49:53,571 fail2ban.server         [16027]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 00:49:53,572 fail2ban.observer       [16027]: INFO    Observer start...
+2026-02-04 00:49:53,579 fail2ban.database       [16027]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 00:49:53,580 fail2ban.jail           [16027]: INFO    Creating new jail 'sshd'
+2026-02-04 00:49:53,847 fail2ban.jail           [16027]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 00:49:53,848 fail2ban.jail           [16027]: INFO    Initiated 'systemd' backend
+2026-02-04 00:49:53,850 fail2ban.filter         [16027]: INFO      maxLines: 1
+2026-02-04 00:49:53,870 fail2ban.filtersystemd  [16027]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:49:53,871 fail2ban.filter         [16027]: INFO      maxRetry: 4
+2026-02-04 00:49:53,871 fail2ban.filter         [16027]: INFO      findtime: 30
+2026-02-04 00:49:53,871 fail2ban.actions        [16027]: INFO      banTime: 60
+2026-02-04 00:49:53,871 fail2ban.filter         [16027]: INFO      encoding: UTF-8
+2026-02-04 00:49:53,872 fail2ban.jail           [16027]: INFO    Creating new jail 'ssh'
+2026-02-04 00:49:53,872 fail2ban.jail           [16027]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 00:49:53,872 fail2ban.jail           [16027]: INFO    Initiated 'systemd' backend
+2026-02-04 00:49:53,873 fail2ban.filter         [16027]: INFO      maxLines: 1
+2026-02-04 00:49:53,874 fail2ban.filtersystemd  [16027]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:49:53,874 fail2ban.filter         [16027]: INFO      maxRetry: 4
+2026-02-04 00:49:53,874 fail2ban.filter         [16027]: INFO      findtime: 30
+2026-02-04 00:49:53,874 fail2ban.actions        [16027]: INFO      banTime: 60
+2026-02-04 00:49:53,874 fail2ban.filter         [16027]: INFO      encoding: UTF-8
+2026-02-04 00:49:53,877 fail2ban.filtersystemd  [16027]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 00:49:53,878 fail2ban.jail           [16027]: INFO    Jail 'sshd' started
+2026-02-04 00:49:53,879 fail2ban.filtersystemd  [16027]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 00:49:53,880 fail2ban.jail           [16027]: INFO    Jail 'ssh' started
+2026-02-04 00:55:06,962 fail2ban.server         [16027]: INFO    Shutdown in progress...
+2026-02-04 00:55:06,963 fail2ban.observer       [16027]: INFO    Observer stop ... try to end queue 5 seconds
+2026-02-04 00:55:06,983 fail2ban.observer       [16027]: INFO    Observer stopped, 0 events remaining.
+2026-02-04 00:55:07,024 fail2ban.server         [16027]: INFO    Stopping all jails
+2026-02-04 00:55:07,266 fail2ban.actions        [16027]: NOTICE  [ssh] Flush ticket(s) with iptablesd
+2026-02-04 00:55:07,267 fail2ban.actions        [16027]: NOTICE  [sshd] Flush ticket(s) with iptables
+2026-02-04 00:55:07,267 fail2ban.jail           [16027]: INFO    Jail 'sshd' stopped
+2026-02-04 00:55:07,267 fail2ban.jail           [16027]: INFO    Jail 'ssh' stopped
+2026-02-04 00:55:07,268 fail2ban.database       [16027]: INFO    Connection to database closed.
+2026-02-04 00:55:07,268 fail2ban.server         [16027]: INFO    Exiting Fail2ban
+2026-02-04 00:55:07,516 fail2ban.server         [18142]: INFO    --------------------------------------------------
+2026-02-04 00:55:07,516 fail2ban.server         [18142]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 00:55:07,517 fail2ban.observer       [18142]: INFO    Observer start...
+2026-02-04 00:55:07,523 fail2ban.database       [18142]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 00:55:07,524 fail2ban.jail           [18142]: INFO    Creating new jail 'sshd'
+2026-02-04 00:55:07,809 fail2ban.jail           [18142]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 00:55:07,810 fail2ban.jail           [18142]: INFO    Initiated 'systemd' backend
+2026-02-04 00:55:07,811 fail2ban.filter         [18142]: INFO      maxLines: 1
+2026-02-04 00:55:07,832 fail2ban.filtersystemd  [18142]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:55:07,832 fail2ban.filter         [18142]: INFO      maxRetry: 4
+2026-02-04 00:55:07,833 fail2ban.filter         [18142]: INFO      findtime: 30
+2026-02-04 00:55:07,833 fail2ban.actions        [18142]: INFO      banTime: 60
+2026-02-04 00:55:07,833 fail2ban.filter         [18142]: INFO      encoding: UTF-8
+2026-02-04 00:55:07,833 fail2ban.jail           [18142]: INFO    Creating new jail 'ssh'
+2026-02-04 00:55:07,833 fail2ban.jail           [18142]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 00:55:07,834 fail2ban.jail           [18142]: INFO    Initiated 'systemd' backend
+2026-02-04 00:55:07,834 fail2ban.filter         [18142]: INFO      maxLines: 1
+2026-02-04 00:55:07,835 fail2ban.filtersystemd  [18142]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 00:55:07,836 fail2ban.filter         [18142]: INFO      maxRetry: 4
+2026-02-04 00:55:07,836 fail2ban.filter         [18142]: INFO      findtime: 60
+2026-02-04 00:55:07,836 fail2ban.actions        [18142]: INFO      banTime: 60
+2026-02-04 00:55:07,836 fail2ban.filter         [18142]: INFO      encoding: UTF-8
+2026-02-04 00:55:07,838 fail2ban.filtersystemd  [18142]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 00:55:07,840 fail2ban.jail           [18142]: INFO    Jail 'sshd' started
+2026-02-04 00:55:07,841 fail2ban.filtersystemd  [18142]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 00:55:07,842 fail2ban.jail           [18142]: INFO    Jail 'ssh' started
+2026-02-04 01:08:00,504 fail2ban.server         [18142]: INFO    Shutdown in progress...
+2026-02-04 01:08:00,504 fail2ban.observer       [18142]: INFO    Observer stop ... try to end queue 5 seconds
+2026-02-04 01:08:00,524 fail2ban.observer       [18142]: INFO    Observer stopped, 0 events remaining.
+2026-02-04 01:08:00,565 fail2ban.server         [18142]: INFO    Stopping all jails
+2026-02-04 01:08:00,649 fail2ban.actions        [18142]: NOTICE  [sshd] Flush ticket(s) with iptables
+2026-02-04 01:08:00,649 fail2ban.actions        [18142]: NOTICE  [ssh] Flush ticket(s) with iptablesd
+2026-02-04 01:08:00,724 fail2ban.jail           [18142]: INFO    Jail 'sshd' stopped
+2026-02-04 01:08:00,724 fail2ban.jail           [18142]: INFO    Jail 'ssh' stopped
+2026-02-04 01:08:00,724 fail2ban.database       [18142]: INFO    Connection to database closed.
+2026-02-04 01:08:00,724 fail2ban.server         [18142]: INFO    Exiting Fail2ban
+2026-02-04 01:09:20,875 fail2ban.server         [21002]: INFO    --------------------------------------------------
+2026-02-04 01:09:20,876 fail2ban.server         [21002]: INFO    Starting Fail2ban v1.0.2
+2026-02-04 01:09:20,877 fail2ban.observer       [21002]: INFO    Observer start...
+2026-02-04 01:09:20,882 fail2ban.database       [21002]: INFO    Connected to fail2ban persistent database '/var/lib/fail2ban/fail2ban.sqlite3'
+2026-02-04 01:09:20,882 fail2ban.jail           [21002]: INFO    Creating new jail 'sshd'
+2026-02-04 01:09:21,156 fail2ban.jail           [21002]: INFO    Jail 'sshd' uses systemd {}
+2026-02-04 01:09:21,157 fail2ban.jail           [21002]: INFO    Initiated 'systemd' backend
+2026-02-04 01:09:21,158 fail2ban.filter         [21002]: INFO      maxLines: 1
+2026-02-04 01:09:21,179 fail2ban.filtersystemd  [21002]: INFO    [sshd] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 01:09:21,179 fail2ban.filter         [21002]: INFO      maxRetry: 4
+2026-02-04 01:09:21,179 fail2ban.filter         [21002]: INFO      findtime: 30
+2026-02-04 01:09:21,179 fail2ban.actions        [21002]: INFO      banTime: 60
+2026-02-04 01:09:21,180 fail2ban.filter         [21002]: INFO      encoding: UTF-8
+2026-02-04 01:09:21,180 fail2ban.jail           [21002]: INFO    Creating new jail 'ssh'
+2026-02-04 01:09:21,180 fail2ban.jail           [21002]: INFO    Jail 'ssh' uses systemd {}
+2026-02-04 01:09:21,181 fail2ban.jail           [21002]: INFO    Initiated 'systemd' backend
+2026-02-04 01:09:21,182 fail2ban.filter         [21002]: INFO      maxLines: 1
+2026-02-04 01:09:21,183 fail2ban.filtersystemd  [21002]: INFO    [ssh] Added journal match for: '_SYSTEMD_UNIT=sshd.service + _COMM=sshd'
+2026-02-04 01:09:21,183 fail2ban.filter         [21002]: INFO      maxRetry: 4
+2026-02-04 01:09:21,183 fail2ban.filter         [21002]: INFO      findtime: 60
+2026-02-04 01:09:21,183 fail2ban.actions        [21002]: INFO      banTime: 60
+2026-02-04 01:09:21,183 fail2ban.filter         [21002]: INFO      encoding: UTF-8
+2026-02-04 01:09:21,185 fail2ban.filtersystemd  [21002]: INFO    [sshd] Jail is in operation now (process new journal entries)
+2026-02-04 01:09:21,186 fail2ban.jail           [21002]: INFO    Jail 'sshd' started
+2026-02-04 01:09:21,188 fail2ban.filtersystemd  [21002]: INFO    [ssh] Jail is in operation now (process new journal entries)
+2026-02-04 01:09:21,189 fail2ban.jail           [21002]: INFO    Jail 'ssh' started
+2026-02-04 01:51:31,713 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:31
+2026-02-04 01:51:31,716 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:31
+2026-02-04 01:51:32,458 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,458 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,459 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,460 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,460 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,461 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,461 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,462 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,463 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,464 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,464 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,465 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,465 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,466 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,466 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,466 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,467 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,467 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,467 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,469 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,470 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,470 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,472 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,469 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,473 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,474 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,474 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,475 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,475 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,476 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,478 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,478 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:32
+2026-02-04 01:51:32,538 fail2ban.actions        [21002]: NOTICE  [sshd] Ban 192.168.0.114
+2026-02-04 01:51:32,541 fail2ban.actions        [21002]: NOTICE  [ssh] Ban 192.168.0.114
+2026-02-04 01:51:33,958 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,958 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,959 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,959 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,960 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,960 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,961 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,984 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,985 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,985 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,985 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,986 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,986 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,986 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,987 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,987 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,987 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,988 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,989 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,989 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,989 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,990 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,990 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,991 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,991 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,992 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,992 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,992 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,993 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,993 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,993 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:51:33,994 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:51:33
+2026-02-04 01:52:33,853 fail2ban.actions        [21002]: NOTICE  [sshd] Unban 192.168.0.114
+2026-02-04 01:52:33,868 fail2ban.actions        [21002]: NOTICE  [ssh] Unban 192.168.0.114
+2026-02-04 01:52:34,708 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:34
+2026-02-04 01:52:34,709 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:34
+2026-02-04 01:52:34,709 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:34
+2026-02-04 01:52:34,711 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:34
+2026-02-04 01:52:35,822 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:35,823 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:35,824 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:35,824 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:35,870 fail2ban.actions        [21002]: NOTICE  [sshd] Ban 192.168.0.114
+2026-02-04 01:52:35,887 fail2ban.actions        [21002]: NOTICE  [ssh] Ban 192.168.0.114
+2026-02-04 01:52:36,165 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:36,166 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:35
+2026-02-04 01:52:36,166 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:36
+2026-02-04 01:52:36,166 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:36
+2026-02-04 01:52:38,316 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:38
+2026-02-04 01:52:38,316 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:38
+2026-02-04 01:52:38,317 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:52:38
+2026-02-04 01:52:38,317 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:52:38
+2026-02-04 01:53:38,357 fail2ban.actions        [21002]: NOTICE  [ssh] Unban 192.168.0.114
+2026-02-04 01:53:38,545 fail2ban.actions        [21002]: NOTICE  [sshd] Unban 192.168.0.114
+2026-02-04 01:53:43,207 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,208 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,209 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,209 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,210 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,211 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,212 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,213 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:53:42
+2026-02-04 01:53:43,577 fail2ban.actions        [21002]: NOTICE  [ssh] Ban 192.168.0.114
+2026-02-04 01:53:43,765 fail2ban.actions        [21002]: NOTICE  [sshd] Ban 192.168.0.114
+2026-02-04 01:53:44,958 fail2ban.filter         [21002]: INFO    [sshd] Found 192.168.0.114 - 2026-02-04 01:53:44
+2026-02-04 01:53:44,959 fail2ban.filter         [21002]: INFO    [ssh] Found 192.168.0.114 - 2026-02-04 01:53:44
+2026-02-04 15:00:42,558 fail2ban.actions        [21002]: NOTICE  [ssh] Unban 192.168.0.114
+2026-02-04 15:00:42,747 fail2ban.actions        [21002]: NOTICE  [sshd] Unban 192.168.0.114

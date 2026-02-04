@@ -1,0 +1,74 @@
+root@AlmaGameSergRus:/home/tankist# apt-get install fail2ban -y
+Чтение списков пакетов… Готово
+Построение дерева зависимостей… Готово
+Чтение информации о состоянии… Готово
+Предлагаемые пакеты:
+  mailx system-log-daemon monit sqlite3
+Следующие НОВЫЕ пакеты будут установлены:
+  fail2ban
+Обновлено 0 пакетов, установлено 1 новых пакетов, для удаления отмечено 0 пакетов, и 109 пакетов не обновлено.
+Необходимо скачать 0 B/451 kB архивов.
+После данной операции объём занятого дискового пространства возрастёт на 2 180 kB.
+Выбор ранее не выбранного пакета fail2ban.
+(Чтение базы данных … на данный момент установлено 56486 файлов и каталогов.)
+Подготовка к распаковке …/fail2ban_1.0.2-2_all.deb …
+Распаковывается fail2ban (1.0.2-2) …
+Настраивается пакет fail2ban (1.0.2-2) …
+Created symlink /etc/systemd/system/multi-user.target.wants/fail2ban.service → /lib/systemd/system/fail2ban.service.
+Обрабатываются триггеры для man-db (2.11.2-2) …
+
+root@AlmaGameSergRus:/home/tankist# systemctl enable fail2ban
+Synchronizing state of fail2ban.service with SysV service script with /lib/systemd/systemd-sysv-install.
+Executing: /lib/systemd/systemd-sysv-install enable fail2ban
+root@AlmaGameSergRus:/home/tankist# systemctl start fail2ban
+root@AlmaGameSergRus:/home/tankist# cd /etc/fail2ban/jail.d/
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# nano default.conf
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# cat default.conf
+[DEFAULT]
+maxretry = 4
+findtime = 30
+bantime = 60
+action = iptables
+ignoreip = 192.168.0.101 192.168.0.109
+backend = systemd
+allowipv6 = auto
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# cat defaults-debian.conf
+[sshd]
+enabled = true
+backend = systemd
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# nano ssh.conf
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# cat ssh.conf
+[ssh]
+enabled = true
+port = ssh
+filter = sshd
+action = iptables[name=sshd]
+logpath = /var/log/auth.log
+backend = systemd
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# nano service.conf
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# cat service.conf
+[ssh]
+enabled = true
+port = ssh
+filter = sshd
+action = iptables[name=sshd, port=ssh, protocol=tcp]
+logpath = /var/log/auth.log
+maxretry = 4
+findtime = 60
+
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# systemctl restart fail2ban
+root@AlmaGameSergRus:/etc/fail2ban/jail.d# systemctl status fail2ban
+● fail2ban.service - Fail2Ban Service
+     Loaded: loaded (/lib/systemd/system/fail2ban.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-02-04 00:49:53 +04; 3s ago
+       Docs: man:fail2ban(1)
+   Main PID: 16027 (fail2ban-server)
+      Tasks: 7 (limit: 2300)
+     Memory: 31.5M
+        CPU: 488ms
+     CGroup: /system.slice/fail2ban.service
+             └─16027 /usr/bin/python3 /usr/bin/fail2ban-server -xf start
+
+фев 04 00:49:53 AlmaGameSergRus systemd[1]: Started fail2ban.service - Fail2Ban Service.
+фев 04 00:49:53 AlmaGameSergRus fail2ban-server[16027]: 2026-02-04 00:49:53,526 fail2ban.configreader   [16027]: WARNING 'allowipv6' not defined in 'Definition'. Using default one: 'auto'
+фев 04 00:49:53 AlmaGameSergRus fail2ban-server[16027]: Server ready

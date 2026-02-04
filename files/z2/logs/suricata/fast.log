@@ -1,0 +1,154 @@
+02/03/2026-21:10:57.050554  [**] [1:2013504:6] ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management [**] [Classification: Not Suspicious Traffic] [Priority: 3] {TCP} 192.168.0.109:48160 -> 146.75.122.132:80
+02/03/2026-21:10:57.184538  [**] [1:2013504:6] ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management [**] [Classification: Not Suspicious Traffic] [Priority: 3] {TCP} 192.168.0.109:48168 -> 146.75.122.132:80
+02/03/2026-21:10:57.248187  [**] [1:2013504:6] ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management [**] [Classification: Not Suspicious Traffic] [Priority: 3] {TCP} 192.168.0.109:48168 -> 146.75.122.132:80
+02/03/2026-21:10:57.451345  [**] [1:2013504:6] ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management [**] [Classification: Not Suspicious Traffic] [Priority: 3] {TCP} 192.168.0.109:48160 -> 146.75.122.132:80
+02/03/2026-21:10:57.682605  [**] [1:2013504:6] ET POLICY GNU/Linux APT User-Agent Outbound likely related to package management [**] [Classification: Not Suspicious Traffic] [Priority: 3] {TCP} 192.168.0.109:48160 -> 146.75.122.132:80
+02/04/2026-01:15:37.630739  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:33142 -> 192.168.0.109:3306
+02/04/2026-01:15:37.685438  [**] [1:2002910:6] ET SCAN Potential VNC Scan 5800-5820 [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:40510 -> 192.168.0.109:5811
+02/04/2026-01:15:37.700584  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:49198 -> 192.168.0.109:1433
+02/04/2026-01:15:37.703880  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:35986 -> 192.168.0.109:1521
+02/04/2026-01:15:37.722123  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:51926 -> 192.168.0.109:5432
+02/04/2026-01:16:13.163575  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:61998 -> 192.168.0.109:3306
+02/04/2026-01:16:13.166181  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:61998 -> 192.168.0.109:1433
+02/04/2026-01:16:13.180605  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:61998 -> 192.168.0.109:5432
+02/04/2026-01:16:13.184326  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:61998 -> 192.168.0.109:1521
+02/04/2026-01:16:34.763836  [**] [1:2010937:3] ET SCAN Suspicious inbound to mySQL port 3306 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:41230 -> 192.168.0.109:3306
+02/04/2026-01:16:34.795209  [**] [1:2010936:3] ET SCAN Suspicious inbound to Oracle SQL port 1521 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:41230 -> 192.168.0.109:1521
+02/04/2026-01:16:34.807283  [**] [1:2010935:3] ET SCAN Suspicious inbound to MSSQL port 1433 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:41230 -> 192.168.0.109:1433
+02/04/2026-01:16:34.823545  [**] [1:2010939:3] ET SCAN Suspicious inbound to PostgreSQL port 5432 [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.0.114:41230 -> 192.168.0.109:5432
+02/04/2026-01:16:41.009809  [**] [1:2009358:6] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40476 -> 192.168.0.109:80
+02/04/2026-01:16:41.009809  [**] [1:2024364:4] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40476 -> 192.168.0.109:80
+02/04/2026-01:16:41.010459  [**] [1:2009358:6] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40480 -> 192.168.0.109:80
+02/04/2026-01:16:41.010459  [**] [1:2024364:4] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40480 -> 192.168.0.109:80
+02/04/2026-01:16:41.019183  [**] [1:2009358:6] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40506 -> 192.168.0.109:80
+02/04/2026-01:16:41.019183  [**] [1:2024364:4] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40506 -> 192.168.0.109:80
+02/04/2026-01:16:41.019779  [**] [1:2009358:6] ET SCAN Nmap Scripting Engine User-Agent Detected (Nmap Scripting Engine) [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40508 -> 192.168.0.109:80
+02/04/2026-01:16:41.019779  [**] [1:2024364:4] ET SCAN Possible Nmap User-Agent Observed [**] [Classification: Web Application Attack] [Priority: 1] {TCP} 192.168.0.114:40508 -> 192.168.0.109:80
+02/04/2026-01:51:31.617438  [**] [1:2001219:20] ET SCAN Potential SSH Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41092 -> 192.168.0.109:22
+02/04/2026-01:51:31.617438  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41092 -> 192.168.0.109:22
+02/04/2026-01:51:31.622734  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41118 -> 192.168.0.109:22
+02/04/2026-01:51:31.627398  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41160 -> 192.168.0.109:22
+02/04/2026-01:51:31.704688  [**] [1:2260002:1] SURICATA Applayer Detect protocol only one direction [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41150 -> 192.168.0.109:22
+02/04/2026-01:51:31.709336  [**] [1:2260002:1] SURICATA Applayer Detect protocol only one direction [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41176 -> 192.168.0.109:22
+02/04/2026-01:51:33.814359  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41210 -> 192.168.0.109:22
+02/04/2026-01:51:34.421496  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41266 -> 192.168.0.109:22
+02/04/2026-01:51:34.502932  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41302 -> 192.168.0.109:22
+02/04/2026-01:51:35.399873  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41240 -> 192.168.0.109:22
+02/04/2026-01:51:35.495567  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41194 -> 192.168.0.109:22
+02/04/2026-01:51:35.495880  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41274 -> 192.168.0.109:22
+02/04/2026-01:51:36.040293  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41078 -> 192.168.0.109:22
+02/04/2026-01:51:36.040294  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41086 -> 192.168.0.109:22
+02/04/2026-01:51:36.071447  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41092 -> 192.168.0.109:22
+02/04/2026-01:51:36.103792  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41102 -> 192.168.0.109:22
+02/04/2026-01:51:36.135999  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41118 -> 192.168.0.109:22
+02/04/2026-01:51:36.136000  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41094 -> 192.168.0.109:22
+02/04/2026-01:51:36.136001  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41096 -> 192.168.0.109:22
+02/04/2026-01:51:36.167384  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41122 -> 192.168.0.109:22
+02/04/2026-01:51:36.167385  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41064 -> 192.168.0.109:22
+02/04/2026-01:51:36.167385  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41120 -> 192.168.0.109:22
+02/04/2026-01:51:36.199523  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:41098 -> 192.168.0.109:22
+02/04/2026-01:51:37.063832  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41220 -> 192.168.0.109:22
+02/04/2026-01:51:37.512347  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41268 -> 192.168.0.109:22
+02/04/2026-01:51:37.544536  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41312 -> 192.168.0.109:22
+02/04/2026-01:51:41.480600  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41240 -> 192.168.0.109:22
+02/04/2026-01:51:41.736677  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41292 -> 192.168.0.109:22
+02/04/2026-01:51:42.951806  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39496 -> 192.168.0.109:22
+02/04/2026-01:51:45.596715  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39526 -> 192.168.0.109:22
+02/04/2026-01:51:49.415875  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41220 -> 192.168.0.109:22
+02/04/2026-01:51:49.671981  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41266 -> 192.168.0.109:22
+02/04/2026-01:51:49.928101  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41302 -> 192.168.0.109:22
+02/04/2026-01:51:51.144262  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39556 -> 192.168.0.109:22
+02/04/2026-01:51:53.576654  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37556 -> 192.168.0.109:22
+02/04/2026-01:51:55.230159  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37584 -> 192.168.0.109:22
+02/04/2026-01:51:57.448005  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37600 -> 192.168.0.109:22
+02/04/2026-01:51:59.486590  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37638 -> 192.168.0.109:22
+02/04/2026-01:52:03.709285  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56248 -> 192.168.0.109:22
+02/04/2026-01:52:05.799919  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41266 -> 192.168.0.109:22
+02/04/2026-01:52:05.832472  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56306 -> 192.168.0.109:22
+02/04/2026-01:52:06.055931  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:41276 -> 192.168.0.109:22
+02/04/2026-01:52:06.458431  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56354 -> 192.168.0.109:22
+02/04/2026-01:52:06.544056  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56400 -> 192.168.0.109:22
+02/04/2026-01:52:06.856636  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56320 -> 192.168.0.109:22
+02/04/2026-01:52:07.464628  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56354 -> 192.168.0.109:22
+02/04/2026-01:52:07.560495  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56400 -> 192.168.0.109:22
+02/04/2026-01:52:08.840129  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56290 -> 192.168.0.109:22
+02/04/2026-01:52:09.448312  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56328 -> 192.168.0.109:22
+02/04/2026-01:52:09.544223  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56392 -> 192.168.0.109:22
+02/04/2026-01:52:10.270932  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56442 -> 192.168.0.109:22
+02/04/2026-01:52:12.415629  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35558 -> 192.168.0.109:22
+02/04/2026-01:52:13.288404  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56442 -> 192.168.0.109:22
+02/04/2026-01:52:13.736208  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56400 -> 192.168.0.109:22
+02/04/2026-01:52:13.736211  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56354 -> 192.168.0.109:22
+02/04/2026-01:52:14.952322  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35580 -> 192.168.0.109:22
+02/04/2026-01:52:16.200728  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35570 -> 192.168.0.109:22
+02/04/2026-01:52:18.184294  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35594 -> 192.168.0.109:22
+02/04/2026-01:52:19.215105  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35608 -> 192.168.0.109:22
+02/04/2026-01:52:20.232426  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35608 -> 192.168.0.109:22
+02/04/2026-01:52:21.416228  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35602 -> 192.168.0.109:22
+02/04/2026-01:52:21.928611  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56370 -> 192.168.0.109:22
+02/04/2026-01:52:22.142125  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:43464 -> 192.168.0.109:22
+02/04/2026-01:52:23.464350  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35626 -> 192.168.0.109:22
+02/04/2026-01:52:25.512645  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56442 -> 192.168.0.109:22
+02/04/2026-01:52:26.728712  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:43496 -> 192.168.0.109:22
+02/04/2026-01:52:27.591995  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:43494 -> 192.168.0.109:22
+02/04/2026-01:52:28.584241  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35570 -> 192.168.0.109:22
+02/04/2026-01:52:29.960725  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:43530 -> 192.168.0.109:22
+02/04/2026-01:52:31.263967  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:43546 -> 192.168.0.109:22
+02/04/2026-01:52:33.405473  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36888 -> 192.168.0.109:22
+02/04/2026-01:52:35.495998  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36878 -> 192.168.0.109:22
+02/04/2026-01:52:37.800268  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56340 -> 192.168.0.109:22
+02/04/2026-01:52:38.056403  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56392 -> 192.168.0.109:22
+02/04/2026-01:52:38.508785  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36940 -> 192.168.0.109:22
+02/04/2026-01:52:38.795387  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36988 -> 192.168.0.109:22
+02/04/2026-01:52:39.528746  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36940 -> 192.168.0.109:22
+02/04/2026-01:52:39.943391  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:36878 -> 192.168.0.109:22
+02/04/2026-01:52:40.040027  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37000 -> 192.168.0.109:22
+02/04/2026-01:52:41.320640  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36938 -> 192.168.0.109:22
+02/04/2026-01:52:41.640328  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:56442 -> 192.168.0.109:22
+02/04/2026-01:52:41.799727  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:35626 -> 192.168.0.109:22
+02/04/2026-01:52:43.176128  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37010 -> 192.168.0.109:22
+02/04/2026-01:52:44.712140  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:35570 -> 192.168.0.109:22
+02/04/2026-01:52:45.736563  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36964 -> 192.168.0.109:22
+02/04/2026-01:52:45.992741  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36988 -> 192.168.0.109:22
+02/04/2026-01:52:48.456303  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:57856 -> 192.168.0.109:22
+02/04/2026-01:52:49.672519  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:57868 -> 192.168.0.109:22
+02/04/2026-01:52:51.688321  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:57868 -> 192.168.0.109:22
+02/04/2026-01:52:53.672896  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36938 -> 192.168.0.109:22
+02/04/2026-01:52:54.440319  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:37000 -> 192.168.0.109:22
+02/04/2026-01:52:56.156520  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34540 -> 192.168.0.109:22
+02/04/2026-01:52:57.512077  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:57882 -> 192.168.0.109:22
+02/04/2026-01:52:58.738345  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34562 -> 192.168.0.109:22
+02/04/2026-01:52:59.976630  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34566 -> 192.168.0.109:22
+02/04/2026-01:53:01.054364  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34598 -> 192.168.0.109:22
+02/04/2026-01:53:03.272328  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39572 -> 192.168.0.109:22
+02/04/2026-01:53:05.192348  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34556 -> 192.168.0.109:22
+02/04/2026-01:53:07.656850  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39582 -> 192.168.0.109:22
+02/04/2026-01:53:09.544695  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39572 -> 192.168.0.109:22
+02/04/2026-01:53:10.056180  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36948 -> 192.168.0.109:22
+02/04/2026-01:53:10.312157  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36988 -> 192.168.0.109:22
+02/04/2026-01:53:10.827164  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39642 -> 192.168.0.109:22
+02/04/2026-01:53:11.592829  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:34540 -> 192.168.0.109:22
+02/04/2026-01:53:12.062476  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36738 -> 192.168.0.109:22
+02/04/2026-01:53:13.032768  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39598 -> 192.168.0.109:22
+02/04/2026-01:53:13.608586  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39630 -> 192.168.0.109:22
+02/04/2026-01:53:14.312521  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39668 -> 192.168.0.109:22
+02/04/2026-01:53:16.136802  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36780 -> 192.168.0.109:22
+02/04/2026-01:53:16.456626  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39594 -> 192.168.0.109:22
+02/04/2026-01:53:17.736144  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39614 -> 192.168.0.109:22
+02/04/2026-01:53:18.984599  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36804 -> 192.168.0.109:22
+02/04/2026-01:53:20.296577  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36748 -> 192.168.0.109:22
+02/04/2026-01:53:22.045988  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46360 -> 192.168.0.109:22
+02/04/2026-01:53:23.624428  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36790 -> 192.168.0.109:22
+02/04/2026-01:53:24.478335  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46366 -> 192.168.0.109:22
+02/04/2026-01:53:26.142282  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46382 -> 192.168.0.109:22
+02/04/2026-01:53:27.464610  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36828 -> 192.168.0.109:22
+02/04/2026-01:53:28.373381  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46394 -> 192.168.0.109:22
+02/04/2026-01:53:29.384536  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46394 -> 192.168.0.109:22
+02/04/2026-01:53:32.840559  [**] [1:2001219:20] ET SCAN Potential SSH Scan [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46372 -> 192.168.0.109:22
+02/04/2026-01:53:32.840559  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:46372 -> 192.168.0.109:22
+02/04/2026-01:53:38.216402  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:39582 -> 192.168.0.109:22
+02/04/2026-01:53:43.592376  [**] [1:2003068:7] ET SCAN Potential SSH Scan OUTBOUND [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 192.168.0.114:36738 -> 192.168.0.109:22
+02/04/2026-01:53:47.016140  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:39590 -> 192.168.0.109:22
+02/04/2026-01:53:47.047358  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:39592 -> 192.168.0.109:22
+02/04/2026-01:53:47.272148  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:39594 -> 192.168.0.109:22
+02/04/2026-01:53:48.071893  [**] [1:2210054:1] SURICATA STREAM excessive retransmissions [**] [Classification: Generic Protocol Command Decode] [Priority: 3] {TCP} 192.168.0.114:39668 -> 192.168.0.109:22
